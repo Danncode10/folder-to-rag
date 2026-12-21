@@ -1,0 +1,9 @@
+sentence-transformers>=5.0
+huggingface_hub
+markitdown[docx,pptx,xlsx,xls,outlook]
+pypdfium2
+pillow
+pillow-heif
+beautifulsoup4
+charset-normalizer
+faster-whisper
